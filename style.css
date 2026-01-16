@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Section Card Look */
+section .bg-white {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section .bg-white:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+button {
+    margin-top: 8px;
+}
+
+/* Footer */
+footer {
+    color: #666;
+    padding: 10px;
+}
